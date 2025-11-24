@@ -1,38 +1,3 @@
-좋습니다, 이 프로젝트는 깃허브에 올려두면 포트폴리오로도 딱 좋아요.
-바로 올릴 수 있게 **레포 이름 / Description / README / 업로드 절차**까지 한 번에 정리해드릴게요.
-
----
-
-## 1. 레포 이름 & Description 추천
-
-### 레포 이름 후보
-
-1. `gesture-music-station`
-2. `react-gesture-music`
-3. `camera-gesture-audio-lab`
-
-개발 중인 코드와 제일 맞는 건:
-
-> **`gesture-music-station`**
-
-### 깃허브 Description 예시
-
-**영문:**
-
-> Real-time camera gesture music app built with React, TensorFlow.js (pose & hand tracking), and Tone.js. Control drums and synth leads with body and finger gestures.
-
-**한글:**
-
-> React + TensorFlow.js + Tone.js로 구현한 제스처 기반 실시간 음악 실험 프로젝트. 몸 동작과 손가락 핀치 제스처로 드럼과 신스 사운드를 연주할 수 있습니다.
-
-둘 중 하나만 써도 되고, 둘 다 섞어서 써도 됩니다.
-
----
-
-## 2. README.md 예시 (그대로 복붙 가능)
-
-프로젝트 루트에 `README.md` 파일 새로 만들어서 아래 내용 붙여 넣으면 됩니다.
-
 ````markdown
 # Gesture Music Station
 
